@@ -106,11 +106,12 @@ public class Start {
 		hamaca = new Hamaca("Violeta", "Esparto");
 		arrayListIDibujableRotable.add(hamaca);
 		arrayListIDibujableRotable.add(hamaca);
+		
+		
+		Scanner myScanner = new Scanner(System.in);
+		myScanner.nextInt();
+		myScanner.nextDouble();
 	}
-	Scanner myScanner = new Scanner(System.in);
-	myScanner.nextInt();
-	myScanner.nextdouble();
-
 	private static void test1() {
 		Employee employee1 = new Employee("Pepe", 23, 20000.50d);
 		
@@ -153,6 +154,79 @@ public class Start {
 		
 		//Student StudentArray[] = new Person[3];
 		
+		/*
+		 private stataic void menuCollection(){
+		 int option = 0;
+		 ArrayList<Hamaca> ArrayListHamaca = new ArrayList<Hamaca>();
+		 do{
+		 option = paintMenu(arrayListHamaca);
+		 switch (option){
+		 case 1:
+		 NewHamaca(arrayListHamaca);
+		 break;
+		 case 2:
+		 ShowCollection(arrayListHamaca);
+		 break;
+		 case 3:
+		 findHamacabyColor(arrayListHamaca);
+		 break;
+		 case 4:
+		 findnewHamacabyColorAndMaterial(arrayListHamaca);
+		 break;
+		 default:
+		 System.out.println("Gracias por usar este programa. Adios");
+		 break;
+		 -- en minusucla no lo encuntra
+		 } 
+		 }while ((option >= 1) &&(option) <= 4));
+		 hecho en clase 
+		 private static int paintMenu(ArrayListarrayList<Hamaca> arrayListHamaca) {
+		 System.out.println("\nMENU";)
+		 System.out.println("----------------------")
+		 System.out.println("1) Alta de hamacas");
+		 System.out.println("2)Mostrar hamacas"
+		 + ("(hay" + arrayListHamaca.size() > 0)
+		 ?("(hay " + arrayList)
+		 System.out.println
+		 System.out.println("")
+		 System.out.println("")
+		 System.out.println("")
+		 solo para los tipos simples ==
+		 
+		 private static void findHamacabycolorandmaterial(ArrayList<Hamaca> arrayListHamaca {
+		 System.out.println("Introduce primero el color que quieres buscar: ")ç
+		 String color = myScanner.next();
+		 System.out.println("Y ahora introduce el material que quieres buscar;");
+		 String material = myscarnner.next ();
+		 do{
+		 if((color.equalIgnorecase(arraylistHamaca.get(i).getcolor()))
+		 && (material.equalsIgnoreCase(arrayLIstHamac.get(i).getTipoMaterial()))){
+		 System:out:println(Encontrado en la psoicon "+ 1
+		 		+ "la hamaca de color " +color
+		 		+ "y material" +material);
+		 		isInCollection = true;
+		 		
+		 1++;
+		 }((!isinCollection) while  ((i < arrayListHamaca.size()));
+if(!isincollection) {
+System.out.println("no encontradala hamaca de color" + color + "y material " + material);
+		 
+		 
+		 }while ((option >= 1) && (option <= 4));
 	}
-
+	private static void dataTest(ArrayList<Hamaca> arrayListHamaca){
+	arrayListHamaca
+		private static void findHamacabyColor(ArrayList<Hamaca> arrayListHamaca) {
+			System.out:println("Introduce el color que quieres buscar: ")
+			String color = myScanner.next();
+			int colorCounter = 0;
+			for (int i = 0; i < arrayListHamaca.size(); i++) {
+				if (color.equalsIgnoreCase(arrayListHamaca.get(i).getColor())) {
+					System.out.println("El elemento de indice" + i + "tiene color" + color);
+				}
+			}
+		System.out.println("He econtrado" + colorCounter + "hamacas de color)
+		}
+		
 }
+*/
